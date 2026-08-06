@@ -1,6 +1,6 @@
 {
   "schema": "razzo.public-worker-status.v2",
-  "state": "started",
+  "state": "completed",
   "workflowRunId": "31106691703",
   "cycleId": "razzo-97d202b8af66",
   "generationId": "razzo-97d202b8af66:g1",
@@ -11,8 +11,8 @@
   "title": "Family Cloud full test suite",
   "kind": "verification",
   "exactInputSha": "b99fd32f296cd323ffd8ad59bf0e335d20fcae73",
-  "observedSha": null,
-  "durationSeconds": null,
+  "observedSha": "b99fd32f296cd323ffd8ad59bf0e335d20fcae73",
+  "durationSeconds": 13.609,
   "error": null,
-  "updatedEpoch": 1786023378.5982358
+  "updatedEpoch": 1786023393.992088
 }
