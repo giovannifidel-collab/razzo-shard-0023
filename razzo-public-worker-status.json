@@ -1,18 +1,18 @@
 {
   "schema": "razzo.public-worker-status.v2",
-  "state": "completed",
-  "workflowRunId": "30960437856",
-  "cycleId": "razzo-9fc39d8816c4",
-  "generationId": "razzo-9fc39d8816c4:g1",
-  "workItemId": "bce4f69f5ad6408af29123ae",
+  "state": "started",
+  "workflowRunId": "31106691703",
+  "cycleId": "razzo-97d202b8af66",
+  "generationId": "razzo-97d202b8af66:g1",
+  "workItemId": "f30153b6d604122eb1650e9c",
   "shard": "razzo-shard-0023",
   "projectId": "family-cloud",
   "repository": "giovannifidel-collab/family-cloud",
   "title": "Family Cloud full test suite",
   "kind": "verification",
-  "exactInputSha": "6b9cdfc6e865204a490456688c55e1d61c5ced41",
-  "observedSha": "6b9cdfc6e865204a490456688c55e1d61c5ced41",
-  "durationSeconds": 12.173,
+  "exactInputSha": "b99fd32f296cd323ffd8ad59bf0e335d20fcae73",
+  "observedSha": null,
+  "durationSeconds": null,
   "error": null,
-  "updatedEpoch": 1785886482.067393
+  "updatedEpoch": 1786023378.5982358
 }
